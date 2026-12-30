@@ -1,3 +1,5 @@
+cd ~/holbertonschool-ai4devs
+cat << 'EOF' > ai_debug_log.md
 ## Bug 1 - bug1.py
 **AI Diagnosis**: The loop starts at `range(len(items) - n + 1, len(items))`, which introduces an off-by-one error and skips the first element of the requested slice (returning `n - 1` items instead of `n`).
 **Suggested Fix**: Change the loop range to `range(len(items) - n, len(items))`.
